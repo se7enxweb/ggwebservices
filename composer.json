@@ -42,6 +42,7 @@
         "gggeek/ggwebservices": "self.version"
     },
     "extra": {
+        "exponential": { "status": "approved" },
         "installer-name": "ggwebservices",
         "exponential-extension-name": "ggwebservices",
         "ezpublish-legacy-extension-name": "ggwebservices"

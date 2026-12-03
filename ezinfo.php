@@ -12,7 +12,8 @@ class ggwebservicesInfo
     {
         return array(
             'Name' => "GG Webservices extension",
-            'Version' => "0.14.8",
+            'Version' => "0.14.9",
+            'Official status' => "Approved",
             'Copyright' => "Copyright (C) 2009-2022 Gaetano Giunta, Copyright (C) 2026 7x",
             'License' => "GNU General Public License v2.0 (or any later version)",
             'Info_url' => "https://github.com/se7enxweb/ggwebservices",
